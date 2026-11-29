@@ -1,5 +1,41 @@
 [
   {
+    "id": 57657,
+    "name": "Rabia Yeşildal",
+    "fullname": "Rabia Yeşildal",
+    "age": "Reşit",
+    "location": "Aksaray",
+    "date": "28/11/2026",
+    "reason": "Tartışma",
+    "by": "Sevgilisi",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.sozcu.com.tr/kan-donduran-vahset-sevgilisini-oldurup-cesediyle-polis-merkezine-gitti-p385137"
+    ],
+    "image": "https://i.anitsayac.com/ii/3252026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=57657"
+  },
+  {
+    "id": 57658,
+    "name": "Filiz Yeşilyurt",
+    "fullname": "Filiz Yeşilyurt",
+    "age": "Reşit",
+    "location": "Bursa",
+    "date": "26/11/2026",
+    "reason": "Tartışma  Boşanma Talebi",
+    "by": "Kocası",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "İntihar",
+    "source": [
+      "https://www.nefes.com.tr/cocugunu-okuldan-almaya-giden-esini-oldurdu-167027"
+    ],
+    "image": "https://i.anitsayac.com/ii/3712026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=57658"
+  },
+  {
     "id": 57650,
     "name": "Esin Özdemir",
     "fullname": "Esin Özdemir",
@@ -132,7 +168,7 @@
     "age": "Reşit",
     "location": "Amasya",
     "date": "15/11/2026",
-    "reason": "Amasya",
+    "reason": "Tartışma",
     "by": "Kocası",
     "protection": "Yok",
     "method": "Ateşli Silah",
@@ -178,24 +214,6 @@
     ],
     "image": "https://i.anitsayac.com/ii/3242026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=57603"
-  },
-  {
-    "id": 57604,
-    "name": "Şefika Yeşildağ",
-    "fullname": "Şefika Yeşildağ",
-    "age": "Reşit",
-    "location": "Aksaray",
-    "date": "12/11/2026",
-    "reason": "Reddedilme",
-    "by": "Eski Kocası",
-    "protection": "Yok",
-    "method": "Kesici Alet",
-    "status": "Tutuklu",
-    "source": [
-      "https://www.hurriyet.com.tr/gundem/eski-es-cinayetinde-kahreden-ayrinti-anahtari-gizlice-alip-sabah-evde-beklemis-43375333"
-    ],
-    "image": "https://i.anitsayac.com/ii/3252026.jpg",
-    "url": "https://anitsayac.com/details.aspx?id=57604"
   },
   {
     "id": 57605,
