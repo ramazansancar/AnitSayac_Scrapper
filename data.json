@@ -1,5 +1,23 @@
 [
   {
+    "id": 57659,
+    "name": "Mine Tepe",
+    "fullname": "Mine Tepe",
+    "age": "Reşit",
+    "location": "İstanbul",
+    "date": "01/12/2026",
+    "reason": "Boşanma Talebi",
+    "by": "Kocası",
+    "protection": "Yok",
+    "method": "Kesici Alet",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.hurriyet.com.tr/gundem/esi-tarafindan-oldurulen-mine-tepenin-bicaklandigi-goruntuler-ortaya-cikti-43397842"
+    ],
+    "image": "https://i.anitsayac.com/ii/3722026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=57659"
+  },
+  {
     "id": 57657,
     "name": "Rabia Yeşildal",
     "fullname": "Rabia Yeşildal",
@@ -12,7 +30,8 @@
     "method": "Ateşli Silah",
     "status": "Tutuklu",
     "source": [
-      "https://www.sozcu.com.tr/kan-donduran-vahset-sevgilisini-oldurup-cesediyle-polis-merkezine-gitti-p385137"
+      "https://www.sozcu.com.tr/kan-donduran-vahset-sevgilisini-oldurup-cesediyle-polis-merkezine-gitti-p385137",
+      "https://www.sozcu.com.tr/aksaray-da-vahsetin-detaylari-ortaya-cikti-once-darp-etti-sonra-oldurdu-cesediyle-kilometrelerce-p385779"
     ],
     "image": "https://i.anitsayac.com/ii/3252026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=57657"
