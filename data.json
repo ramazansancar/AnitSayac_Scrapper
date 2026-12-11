@@ -1,5 +1,59 @@
 [
   {
+    "id": 58603,
+    "name": "Birsel Kaya",
+    "fullname": "Birsel Kaya",
+    "age": "Reşit",
+    "location": "Sivas",
+    "date": "10/12/2026",
+    "reason": "Boşanma Talebi",
+    "by": "Kocası",
+    "protection": "Var (Uzaklaştırma Kararı)",
+    "method": "Ateşli Silah, Kesicİ Alet",
+    "status": "İntihara Teşebbüs",
+    "source": [
+      "https://www.hurriyet.com.tr/gundem/can-guvenligi-icin-tayin-istemisti-ogretmenevinde-dehset-sacan-koca-bogazini-kesti-43409061"
+    ],
+    "image": "https://i.anitsayac.com/ii/3762026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=58603"
+  },
+  {
+    "id": 57663,
+    "name": "İsmi Bilinmiyor",
+    "fullname": "İsmi Bilinmiyor",
+    "age": "Reşit",
+    "location": "İstanbul",
+    "date": "07/12/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Tespit Edilemeyen",
+    "protection": "Yok",
+    "method": "Tespit Edilemeyen",
+    "status": "Tespit Edilemeyen",
+    "source": [
+      "https://www.hurriyet.com.tr/gundem/caddebostan-sahilinde-kadin-cesedi-bulundu-43405422"
+    ],
+    "image": "https://i.anitsayac.com/ii/3752026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=57663"
+  },
+  {
+    "id": 57661,
+    "name": "Gülten Avşar",
+    "fullname": "Gülten Avşar",
+    "age": "Reşit",
+    "location": "Antalya",
+    "date": "07/12/2026",
+    "reason": "Tartışma",
+    "by": "Kocası",
+    "protection": "Yok",
+    "method": "Kesic Alet",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.sozcu.com.tr/esini-olduren-kocanin-sozleri-pes-dedirtti-pisman-olunmaz-mi-boyle-bir-manzarada-p387482"
+    ],
+    "image": "https://i.anitsayac.com/ii/3742026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=57661"
+  },
+  {
     "id": 57660,
     "name": "Havva Canıcebinde",
     "fullname": "Havva Canıcebinde",
@@ -742,6 +796,42 @@
     "url": "https://anitsayac.com/details.aspx?id=57645"
   },
   {
+    "id": 58605,
+    "name": "Emine Kaya",
+    "fullname": "Emine Kaya",
+    "age": "Reşit",
+    "location": "Eskişehir",
+    "date": "14/10/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Torunu",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.hurriyet.com.tr/gundem/ali-tip-raporundaki-detayla-belirlendi-intihar-etti-denilen-kadinin-katili-aileden-cikti-43408165"
+    ],
+    "image": "https://i.anitsayac.com/ii/3662026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=58605"
+  },
+  {
+    "id": 57654,
+    "name": "Naz Aslan",
+    "fullname": "Naz Aslan",
+    "age": "Reşit",
+    "location": "Mardin",
+    "date": "12/10/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Tespit Edilemeyen",
+    "protection": "Yok",
+    "method": "Tespit Edilemeyen",
+    "status": "Soruşturma Sürüyor",
+    "source": [
+      "https://ilketv.com.tr/mardinde-supheli-kadin-olumu-11/"
+    ],
+    "image": "https://i.anitsayac.com/ii/3682026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=57654"
+  },
+  {
     "id": 57644,
     "name": "Canan Bebek",
     "fullname": "Canan Bebek",
@@ -794,24 +884,6 @@
     ],
     "image": "https://i.anitsayac.com/ii/2672026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=57540"
-  },
-  {
-    "id": 57654,
-    "name": "Naz Aslan",
-    "fullname": "Naz Aslan",
-    "age": "Reşit",
-    "location": "Mardin",
-    "date": "12/10/2026",
-    "reason": "Tespit Edilemeyen",
-    "by": "Tespit Edilemeyen",
-    "protection": "Yok",
-    "method": "Tespit Edilemeyen",
-    "status": "Soruşturma Sürüyor",
-    "source": [
-      "https://ilketv.com.tr/mardinde-supheli-kadin-olumu-11/"
-    ],
-    "image": "https://i.anitsayac.com/ii/3682026.jpg",
-    "url": "https://anitsayac.com/details.aspx?id=57654"
   },
   {
     "id": 57539,
@@ -938,24 +1010,6 @@
     ],
     "image": "https://i.anitsayac.com/ii/2632026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=57535"
-  },
-  {
-    "id": 57652,
-    "name": "Aysel Demir",
-    "fullname": "Aysel Demir",
-    "age": "Reşit",
-    "location": "Muğla",
-    "date": "02/10/2026",
-    "reason": "Tespit Edilemeyen",
-    "by": "Tespit Edilemeyen",
-    "protection": "Yok",
-    "method": "Tespit Edilemeyen",
-    "status": "Soruşturma Sürüyor",
-    "source": [
-      "https://www.sabah.com.tr/yasam/muglada-yasli-kadin-evinin-banyosunda-olu-bulundu-7672505"
-    ],
-    "image": "https://i.anitsayac.com/ii/3662026.jpg",
-    "url": "https://anitsayac.com/details.aspx?id=57652"
   },
   {
     "id": 57614,
@@ -4993,6 +5047,24 @@
     ],
     "image": "https://i.anitsayac.com/ii/982026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=54396"
+  },
+  {
+    "id": 58604,
+    "name": "Sıla Doğru",
+    "fullname": "Sıla Doğru",
+    "age": "Reşit",
+    "location": "Balıkesir",
+    "date": "25/03/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Kocası",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.hurriyet.com.tr/gundem/sanigin-sol-eliyle-intihar-etti-iddiasini-otopsi-raporu-curuttu-mermi-sag-sakaktan-girmis-43408770"
+    ],
+    "image": "https://i.anitsayac.com/ii/3772026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=58604"
   },
   {
     "id": 54394,
@@ -86149,6 +86221,24 @@
     ],
     "image": "https://i.anitsayac.com/ii/622015.jpg",
     "url": "https://anitsayac.com/details.aspx?id=1350"
+  },
+  {
+    "id": 57662,
+    "name": "Ayfer Cura",
+    "fullname": "Ayfer Cura",
+    "age": "Reşit",
+    "location": "Konya",
+    "date": "01/01/2015",
+    "reason": "Tespit Edilemeyen",
+    "by": "Kocası, Kayıbiraderi",
+    "protection": "Yok",
+    "method": "Tespit Edilemeyen",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.sozcu.com.tr/11-yillik-faili-mechul-cinayette-sok-itiraf-ayfer-cura-nin-cesedinin-yerini-acikladi-p387463"
+    ],
+    "image": "https://i.anitsayac.com/ii/3022015.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=57662"
   },
   {
     "id": 1327,
