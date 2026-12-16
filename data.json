@@ -1,5 +1,41 @@
 [
   {
+    "id": 59605,
+    "name": "Balımnaz Türkkal",
+    "fullname": "Balımnaz Türkkal",
+    "age": "Reşit",
+    "location": "İzmir",
+    "date": "16/12/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Tanıdığı Birileri",
+    "protection": "Yok",
+    "method": "Boğularak",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.milliyet.com.tr/gundem/antalyada-kahreden-veda-babanin-feryadi-yurekleri-dagladi-yaktin-beni-beratim-7723037"
+    ],
+    "image": "https://i.anitsayac.com/ii/3802026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59605"
+  },
+  {
+    "id": 59606,
+    "name": "Nergiz Türkkal",
+    "fullname": "Nergiz Türkkal",
+    "age": "Reşit",
+    "location": "İzmir",
+    "date": "16/12/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Tanıdığı Birileri",
+    "protection": "Yok",
+    "method": "Boğularak",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.milliyet.com.tr/gundem/antalyada-kahreden-veda-babanin-feryadi-yurekleri-dagladi-yaktin-beni-beratim-7723037"
+    ],
+    "image": "https://i.anitsayac.com/ii/3812026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59606"
+  },
+  {
     "id": 58603,
     "name": "Birsel Kaya",
     "fullname": "Birsel Kaya",
@@ -269,6 +305,24 @@
     ],
     "image": "https://i.anitsayac.com/ii/3702026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=57656"
+  },
+  {
+    "id": 59603,
+    "name": "Sedef Kara",
+    "fullname": "Sedef Kara",
+    "age": "Reşit",
+    "location": "Bursa",
+    "date": "14/11/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Tespit Edilemeyen",
+    "protection": "Yok",
+    "method": "Tespit Edilemeyen",
+    "status": "Tespit Edilemeyen",
+    "source": [
+      "https://www.hurriyet.com.tr/gundem/balikcilar-suda-mont-ve-terlik-gordu-23-yasindaki-sedef-olu-bulundu-43414066"
+    ],
+    "image": "https://i.anitsayac.com/ii/3782026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59603"
   },
   {
     "id": 57606,
@@ -3228,6 +3282,25 @@
     ],
     "image": "https://i.anitsayac.com/ii/1972026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=55483"
+  },
+  {
+    "id": 59604,
+    "name": "Keziban Demirci",
+    "fullname": "Keziban Demirci",
+    "age": "Reşit",
+    "location": "Ankara",
+    "date": "09/07/2026",
+    "reason": "Para",
+    "by": "Tanımadığı Birileri",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.milliyet.com.tr/gundem/annesini-kaybetti-olu-numarasi-yaparak-hayatta-kaldi-naziften-6-ay-sonra-guzel-haber-7528672",
+      "https://www.evrensel.net/haber/6014179/mevsimlik-tarim-iscisi-keziban-demirci-nin-oldurulmesine-iliskin-dava-goruldu-saniklarin-tahliye-talepleri-reddedildi"
+    ],
+    "image": "https://i.anitsayac.com/ii/3792026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59604"
   },
   {
     "id": 55482,
