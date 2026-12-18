@@ -1,5 +1,41 @@
 [
   {
+    "id": 59607,
+    "name": "Nazlı Can Eroğlu",
+    "fullname": "Nazlı Can Eroğlu",
+    "age": "Reşit",
+    "location": "Sivas",
+    "date": "17/12/2026",
+    "reason": "Tartışma",
+    "by": "Kocası",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "İntihar",
+    "source": [
+      "https://www.hurriyet.com.tr/gundem/sivasta-doktor-esini-olduren-bassavci-yasamina-son-verdi-43416880"
+    ],
+    "image": "https://i.anitsayac.com/ii/3822026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59607"
+  },
+  {
+    "id": 59608,
+    "name": "Mira Demirel",
+    "fullname": "Mira Demirel",
+    "age": "Reşit Değil",
+    "location": "İstanbul",
+    "date": "17/12/2026",
+    "reason": "Kayınvalidesi ile Tartışma",
+    "by": "Babası",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.hurriyet.com.tr/gundem/istanbulda-korkunc-olay-12-yasindaki-kizini-silahla-vurup-oldurdu-43417234"
+    ],
+    "image": "https://i.anitsayac.com/ii/3832026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59608"
+  },
+  {
     "id": 59605,
     "name": "Balımnaz Türkkal",
     "fullname": "Balımnaz Türkkal",
