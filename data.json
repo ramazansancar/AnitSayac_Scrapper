@@ -1,5 +1,41 @@
 [
   {
+    "id": 59609,
+    "name": "Bahar Şimşek",
+    "fullname": "Bahar Şimşek",
+    "age": "Reşit",
+    "location": "Şırnak",
+    "date": "19/12/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Tespit Edilemeyen",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.sozcu.com.tr/24-yasindaki-bahar-sokakta-yururken-silahli-saldiriya-ugradi-p390876"
+    ],
+    "image": "https://i.anitsayac.com/ii/3842026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59609"
+  },
+  {
+    "id": 59610,
+    "name": "Şaziye Yasemin Serengil",
+    "fullname": "Şaziye Yasemin Serengil",
+    "age": "Reşit",
+    "location": "Gaziantep",
+    "date": "18/12/2026",
+    "reason": "Tartışma",
+    "by": "Tanıdığı Birisi",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "İntihar",
+    "source": [
+      "https://www.sozcu.com.tr/gaziantep-te-tartistigi-kadini-av-tufegi-ile-oldurup-intihar-etti-p390844"
+    ],
+    "image": "https://i.anitsayac.com/ii/3852026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59610"
+  },
+  {
     "id": 59607,
     "name": "Nazlı Can Eroğlu",
     "fullname": "Nazlı Can Eroğlu",
