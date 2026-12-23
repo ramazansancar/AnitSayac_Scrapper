@@ -1,5 +1,41 @@
 [
   {
+    "id": 59613,
+    "name": "Sümeyye Sancar",
+    "fullname": "Sümeyye Sancar",
+    "age": "Reşit Değil",
+    "location": "Van",
+    "date": "26/12/2026",
+    "reason": "Kaza Kurşunu",
+    "by": "Tanımadığı Birisi",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.hurriyet.com.tr/gundem/ogrenci-servisine-isabet-eden-kursun-kucuk-kizi-hayattan-kopardi-anne-babasi-cenazede-gozyaslarina-boguldu-43422817"
+    ],
+    "image": "https://i.anitsayac.com/ii/3872026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59613"
+  },
+  {
+    "id": 59615,
+    "name": "Ayşe Baykan",
+    "fullname": "Ayşe Baykan",
+    "age": "Reşit",
+    "location": "Aksaray",
+    "date": "22/12/2026",
+    "reason": "Reddedilme",
+    "by": "Tanıdığı Birisi",
+    "protection": "Var (Uzaklaştırma Kararı)",
+    "method": "Ateşli Silah",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.hurriyet.com.tr/gundem/27-yasindaki-cani-evlilik-dayattigi-cocugu-oldurdu-43422284"
+    ],
+    "image": "https://i.anitsayac.com/ii/3892026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59615"
+  },
+  {
     "id": 59611,
     "name": "İrem Beyaz",
     "fullname": "İrem Beyaz",
@@ -4400,6 +4436,24 @@
     ],
     "image": "https://i.anitsayac.com/ii/1422026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=54448"
+  },
+  {
+    "id": 59614,
+    "name": "Ayla Kara",
+    "fullname": "Ayla Kara",
+    "age": "Reşit",
+    "location": "Kahramanmaraş",
+    "date": "15/05/2026",
+    "reason": "Öğrencilerini Korumaya Çalışırken",
+    "by": "Tanıdığı Birisi",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "İntihar",
+    "source": [
+      "https://www.hurriyet.com.tr/gundem/kahramanmarastaki-okul-saldirisi-saldirgan-isa-aras-mersinlinin-discord-yazismalarinin-turkce-cevirisi-dava-dosyasinda-43422519"
+    ],
+    "image": "https://i.anitsayac.com/ii/3882026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59614"
   },
   {
     "id": 54447,
@@ -98666,6 +98720,24 @@
     ],
     "image": "",
     "url": "https://anitsayac.com/details.aspx?id=515"
+  },
+  {
+    "id": 59612,
+    "name": "Sevda Ayhan",
+    "fullname": "Sevda Ayhan",
+    "age": "Reşit",
+    "location": "Sakarya",
+    "date": "07/12/2011",
+    "reason": "Tespit Edilemeyen",
+    "by": "Tanıdığı Birileri",
+    "protection": "Yok",
+    "method": "Tespit Edilemeyen",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.ensonhaber.com/muge-anli-sevda-ayhan-olayi-kayip-mi-oldu-mu-dosyanin-tum-detaylari-h1593399"
+    ],
+    "image": "https://i.anitsayac.com/ii/1362011.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59612"
   },
   {
     "id": 1314,
