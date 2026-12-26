@@ -19,6 +19,42 @@
     "url": "https://anitsayac.com/details.aspx?id=59613"
   },
   {
+    "id": 59616,
+    "name": "Özge Koca",
+    "fullname": "Özge Koca",
+    "age": "Reşit",
+    "location": "Aksaray",
+    "date": "25/12/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Tespit Edilemeyen",
+    "protection": "Yok",
+    "method": "Yüksekten Düşme",
+    "status": "Soruşturma Sürüyor",
+    "source": [
+      "https://www.hurriyet.com.tr/gundem/pencereden-dusup-hayatini-kaybetmisti-18-yasindaki-ozgenin-son-telefon-konusmasi-ortaya-cikti-beni-kurtar-43426909"
+    ],
+    "image": "https://i.anitsayac.com/ii/3902026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59616"
+  },
+  {
+    "id": 59617,
+    "name": "Esra Özkan",
+    "fullname": "Esra Özkan",
+    "age": "Reşit",
+    "location": "Mardin",
+    "date": "25/12/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Tanımadığı Birisi",
+    "protection": "Yok",
+    "method": "Kesici Alet",
+    "status": "Aranıyor",
+    "source": [
+      "https://www.hurriyet.com.tr/gundem/yolda-yuruyen-2-kadina-carpti-sonra-birini-bicaklayip-oldurdu-43427015"
+    ],
+    "image": "https://i.anitsayac.com/ii/3912026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59617"
+  },
+  {
     "id": 59615,
     "name": "Ayşe Baykan",
     "fullname": "Ayşe Baykan",
@@ -83934,6 +83970,24 @@
     ],
     "image": "https://i.anitsayac.com/ii/1422015.jpg",
     "url": "https://anitsayac.com/details.aspx?id=1483"
+  },
+  {
+    "id": 59618,
+    "name": "Ayşe Atasaray",
+    "fullname": "Ayşe Atasaray",
+    "age": "Reşit",
+    "location": "Ankara",
+    "date": "13/06/2015",
+    "reason": "Tespit Edilemeyen",
+    "by": "Sevgilisi",
+    "protection": "Yok",
+    "method": "Darp",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.hurriyet.com.tr/gundem/aysenin-katili-7-yil-sonra-hakim-karsisinda-43426141"
+    ],
+    "image": "https://i.anitsayac.com/ii/3032015.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59618"
   },
   {
     "id": 1476,
