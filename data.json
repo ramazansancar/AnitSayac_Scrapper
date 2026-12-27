@@ -43,13 +43,14 @@
     "age": "Reşit",
     "location": "Mardin",
     "date": "25/12/2026",
-    "reason": "Tespit Edilemeyen",
-    "by": "Tanımadığı Birisi",
+    "reason": "Reddedilme",
+    "by": "Kocası",
     "protection": "Yok",
     "method": "Kesici Alet",
-    "status": "Aranıyor",
+    "status": "Tutuklu",
     "source": [
-      "https://www.hurriyet.com.tr/gundem/yolda-yuruyen-2-kadina-carpti-sonra-birini-bicaklayip-oldurdu-43427015"
+      "https://www.hurriyet.com.tr/gundem/yolda-yuruyen-2-kadina-carpti-sonra-birini-bicaklayip-oldurdu-43427015",
+      "https://www.sozcu.com.tr/15-gun-once-ailesinin-yanina-donmustu-cani-esin-plani-desifre-oldu-p393867"
     ],
     "image": "https://i.anitsayac.com/ii/3912026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=59617"
