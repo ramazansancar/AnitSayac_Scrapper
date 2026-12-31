@@ -1,5 +1,23 @@
 [
   {
+    "id": 59620,
+    "name": "Medine Akgül",
+    "fullname": "Medine Akgül",
+    "age": "Reşit",
+    "location": "Konya",
+    "date": "30/12/2026",
+    "reason": "Tartışma",
+    "by": "Kocası",
+    "protection": "Yok",
+    "method": "Kesici Alet",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.sozcu.com.tr/konya-da-korkunc-cinayet-11-cocugunun-annesini-12-bicak-darbesiyle-katletti-p394939"
+    ],
+    "image": "https://i.anitsayac.com/ii/3932026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59620"
+  },
+  {
     "id": 59619,
     "name": "Nuray Sarıgül",
     "fullname": "Nuray Sarıgül",
@@ -72,6 +90,24 @@
     ],
     "image": "https://i.anitsayac.com/ii/3912026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=59617"
+  },
+  {
+    "id": 59623,
+    "name": "Güneş Takır",
+    "fullname": "Güneş Takır",
+    "age": "Reşit Değil",
+    "location": "Giresun",
+    "date": "23/12/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Tespit Edilemeyen",
+    "protection": "Yok",
+    "method": "Yüksekten Düşme",
+    "status": "Soruşturma Sürüyor",
+    "source": [
+      "https://www.hurriyet.com.tr/gundem/giresunda-aci-olay-8inci-kattan-dusen-13-yasindaki-gunes-kurtarilamadi-43424108"
+    ],
+    "image": "https://i.anitsayac.com/ii/3942026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59623"
   },
   {
     "id": 59615,
@@ -9327,6 +9363,24 @@
     ],
     "image": "https://i.anitsayac.com/ii/3222025.jpg",
     "url": "https://anitsayac.com/details.aspx?id=50312"
+  },
+  {
+    "id": 59621,
+    "name": "Emine Kolay",
+    "fullname": "Emine Kolay",
+    "age": "Reşit",
+    "location": "Malatya",
+    "date": "09/09/2025",
+    "reason": "Tespit Edilemeyen",
+    "by": "Kocası",
+    "protection": "Yok",
+    "method": "Kesici Alet",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.sozcu.com.tr/bicagin-uzerine-dustu-demisti-savci-kasten-oldurmekten-ceza-istedi-p394872"
+    ],
+    "image": "https://i.anitsayac.com/ii/4622025.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59621"
   },
   {
     "id": 50284,
@@ -106417,6 +106471,24 @@
     ],
     "image": "",
     "url": "https://anitsayac.com/details.aspx?id=218"
+  },
+  {
+    "id": 59622,
+    "name": "İsmi Bilinmiyor",
+    "fullname": "İsmi Bilinmiyor",
+    "age": "Reşit Değil",
+    "location": "Balıkesir",
+    "date": "10/05/2009",
+    "reason": "Tespit Edilemeyen",
+    "by": "Babası",
+    "protection": "Yok",
+    "method": "Tespit Edilemeyen",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.sozcu.com.tr/17-yil-sonra-cozulen-bebek-cinayeti-babaya-agirlastirilmis-muebbet-p394752"
+    ],
+    "image": "https://i.anitsayac.com/ii/1292009.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59622"
   },
   {
     "id": 859,
