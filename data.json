@@ -110,6 +110,24 @@
     "url": "https://anitsayac.com/details.aspx?id=59623"
   },
   {
+    "id": 59635,
+    "name": "Özgül Abatay",
+    "fullname": "Özgül Abatay",
+    "age": "Reşit",
+    "location": "Kayseri",
+    "date": "22/12/2026",
+    "reason": "Tartışma  Boşanma Talebi",
+    "by": "Kocası",
+    "protection": "Yok",
+    "method": "Kesicİ Alet",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.cumhuriyet.com.tr/turkiye/bosanma-asamasinda-oldugu-erkek-tarafindan-olduruldu-2567200"
+    ],
+    "image": "https://i.anitsayac.com/ii/4022026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59635"
+  },
+  {
     "id": 59615,
     "name": "Ayşe Baykan",
     "fullname": "Ayşe Baykan",
@@ -272,24 +290,6 @@
     "url": "https://anitsayac.com/details.aspx?id=58603"
   },
   {
-    "id": 57663,
-    "name": "İsmi Bilinmiyor",
-    "fullname": "İsmi Bilinmiyor",
-    "age": "Reşit",
-    "location": "İstanbul",
-    "date": "07/12/2026",
-    "reason": "Tespit Edilemeyen",
-    "by": "Tespit Edilemeyen",
-    "protection": "Yok",
-    "method": "Tespit Edilemeyen",
-    "status": "Tespit Edilemeyen",
-    "source": [
-      "https://www.hurriyet.com.tr/gundem/caddebostan-sahilinde-kadin-cesedi-bulundu-43405422"
-    ],
-    "image": "https://i.anitsayac.com/ii/3752026.jpg",
-    "url": "https://anitsayac.com/details.aspx?id=57663"
-  },
-  {
     "id": 57661,
     "name": "Gülten Avşar",
     "fullname": "Gülten Avşar",
@@ -306,6 +306,24 @@
     ],
     "image": "https://i.anitsayac.com/ii/3742026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=57661"
+  },
+  {
+    "id": 57663,
+    "name": "İsmi Bilinmiyor",
+    "fullname": "İsmi Bilinmiyor",
+    "age": "Reşit",
+    "location": "İstanbul",
+    "date": "07/12/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Tespit Edilemeyen",
+    "protection": "Yok",
+    "method": "Tespit Edilemeyen",
+    "status": "Tespit Edilemeyen",
+    "source": [
+      "https://www.hurriyet.com.tr/gundem/caddebostan-sahilinde-kadin-cesedi-bulundu-43405422"
+    ],
+    "image": "https://i.anitsayac.com/ii/3752026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=57663"
   },
   {
     "id": 57660,
@@ -361,6 +379,24 @@
     ],
     "image": "https://i.anitsayac.com/ii/3252026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=57657"
+  },
+  {
+    "id": 59642,
+    "name": "Nazlı Ay",
+    "fullname": "Nazlı Ay",
+    "age": "Reşit",
+    "location": "Antalya",
+    "date": "27/11/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Tanıdığı Birileri",
+    "protection": "Yok",
+    "method": "Yüksekten Düşme",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.yenibakishaber.com/balkondan-dusen-26-yasindaki-kadin-hayatini-kaybetti"
+    ],
+    "image": "https://i.anitsayac.com/ii/4092026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59642"
   },
   {
     "id": 57658,
@@ -543,6 +579,24 @@
     "url": "https://anitsayac.com/details.aspx?id=59603"
   },
   {
+    "id": 59634,
+    "name": "Aysel Sakaldaş",
+    "fullname": "Aysel Sakaldaş",
+    "age": "Reşit",
+    "location": "Çanakkale",
+    "date": "13/11/2026",
+    "reason": "Tartışma",
+    "by": "Eski Kocası",
+    "protection": "Yok",
+    "method": "Kesici Alet",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.milligazete.com.tr/aysel-sakaldas-neden-oldu-kac-yasindaydi-canakkale-bayramicte-ne-oldu-eski-esi-famettin-uyar-kim-tutuklandi-mi"
+    ],
+    "image": "https://i.anitsayac.com/ii/4012026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59634"
+  },
+  {
     "id": 57606,
     "name": "Anna Barakat",
     "fullname": "Anna Barakat",
@@ -689,6 +743,24 @@
     "url": "https://anitsayac.com/details.aspx?id=57595"
   },
   {
+    "id": 59633,
+    "name": "Satı Aydoğmuş",
+    "fullname": "Satı Aydoğmuş",
+    "age": "Reşit",
+    "location": "Afyonkarahisar",
+    "date": "06/11/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Tanımadığı Birisi",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "Tutuklu",
+    "source": [
+      "https://haber.sol.org.tr/haber/afyon-saldirisi-hayatini-kaybeden-8-kisinin-kimligi-belli-oldu-415807"
+    ],
+    "image": "https://i.anitsayac.com/ii/4002026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59633"
+  },
+  {
     "id": 57594,
     "name": "Melek Gökçer",
     "fullname": "Melek Gökçer",
@@ -796,6 +868,24 @@
     ],
     "image": "https://i.anitsayac.com/ii/3072026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=57585"
+  },
+  {
+    "id": 59641,
+    "name": "Yıldız Şahinuşağı",
+    "fullname": "Yıldız Şahinuşağı",
+    "age": "Reşit",
+    "location": "Gaziantep",
+    "date": "02/11/2026",
+    "reason": "Kaza Kurşunu",
+    "by": "Tanımadığı Birisi",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.yenibakishaber.com/maganda-kursunuyla-yaralanan-kadin-hayatini-kaybetti"
+    ],
+    "image": "https://i.anitsayac.com/ii/4082026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59641"
   },
   {
     "id": 57649,
@@ -1050,22 +1140,22 @@
     "url": "https://anitsayac.com/details.aspx?id=57560"
   },
   {
-    "id": 57645,
-    "name": "Ebru Serep",
-    "fullname": "Ebru Serep",
+    "id": 59632,
+    "name": "Pınar Güneş",
+    "fullname": "Pınar Güneş",
     "age": "Reşit",
     "location": "İzmir",
-    "date": "14/10/2026",
-    "reason": "Kıskançlık",
-    "by": "Eski Sevgilisi",
+    "date": "15/10/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Tanıdığı Birileri",
     "protection": "Yok",
-    "method": "Yangın Çıkartılarak",
+    "method": "Ateşli Silah",
     "status": "Tutuklu",
     "source": [
-      "https://www.haberturk.com/gundem/son-dakika-haberi-eski-sevgili-ebru-serep-i-eviyle-yakti-iste-katilin-gerekcesi-3919656"
+      "https://www.evrensel.net/haber/6005065/izmirde-kadin-cinayeti-pinar-gunes-iki-erkek-tarafindan-olduruldu"
     ],
-    "image": "https://i.anitsayac.com/ii/3592026.jpg",
-    "url": "https://anitsayac.com/details.aspx?id=57645"
+    "image": "https://i.anitsayac.com/ii/3992026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59632"
   },
   {
     "id": 58605,
@@ -1086,22 +1176,22 @@
     "url": "https://anitsayac.com/details.aspx?id=58605"
   },
   {
-    "id": 57654,
-    "name": "Naz Aslan",
-    "fullname": "Naz Aslan",
+    "id": 57645,
+    "name": "Ebru Serep",
+    "fullname": "Ebru Serep",
     "age": "Reşit",
-    "location": "Mardin",
-    "date": "12/10/2026",
-    "reason": "Tespit Edilemeyen",
-    "by": "Tespit Edilemeyen",
+    "location": "İzmir",
+    "date": "14/10/2026",
+    "reason": "Kıskançlık",
+    "by": "Eski Sevgilisi",
     "protection": "Yok",
-    "method": "Tespit Edilemeyen",
-    "status": "Soruşturma Sürüyor",
+    "method": "Yangın Çıkartılarak",
+    "status": "Tutuklu",
     "source": [
-      "https://ilketv.com.tr/mardinde-supheli-kadin-olumu-11/"
+      "https://www.haberturk.com/gundem/son-dakika-haberi-eski-sevgili-ebru-serep-i-eviyle-yakti-iste-katilin-gerekcesi-3919656"
     ],
-    "image": "https://i.anitsayac.com/ii/3682026.jpg",
-    "url": "https://anitsayac.com/details.aspx?id=57654"
+    "image": "https://i.anitsayac.com/ii/3592026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=57645"
   },
   {
     "id": 57644,
@@ -1156,6 +1246,24 @@
     ],
     "image": "https://i.anitsayac.com/ii/2672026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=57540"
+  },
+  {
+    "id": 57654,
+    "name": "Naz Aslan",
+    "fullname": "Naz Aslan",
+    "age": "Reşit",
+    "location": "Mardin",
+    "date": "12/10/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Tespit Edilemeyen",
+    "protection": "Yok",
+    "method": "Tespit Edilemeyen",
+    "status": "Soruşturma Sürüyor",
+    "source": [
+      "https://ilketv.com.tr/mardinde-supheli-kadin-olumu-11/"
+    ],
+    "image": "https://i.anitsayac.com/ii/3682026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=57654"
   },
   {
     "id": 57539,
@@ -1284,24 +1392,6 @@
     "url": "https://anitsayac.com/details.aspx?id=57535"
   },
   {
-    "id": 57614,
-    "name": "Nalan Temelkıran",
-    "fullname": "Nalan Temelkıran",
-    "age": "Reşit",
-    "location": "Kütahya",
-    "date": "30/09/2026",
-    "reason": "Katil kızına büyü yaptığını düşünüyor",
-    "by": "Tanımadığı Birisi",
-    "protection": "Yok",
-    "method": "Kesici Alet",
-    "status": "Tutuklu",
-    "source": [
-      "https://www.dha.com.tr/gundem/2-cocuk-annesi-kadinin-cinayet-suphelisi-tutuklandi-2954050"
-    ],
-    "image": "https://i.anitsayac.com/ii/3332026.jpg",
-    "url": "https://anitsayac.com/details.aspx?id=57614"
-  },
-  {
     "id": 57533,
     "name": "Nalan Temelkıran",
     "fullname": "Nalan Temelkıran",
@@ -1411,6 +1501,24 @@
     "url": "https://anitsayac.com/details.aspx?id=57621"
   },
   {
+    "id": 57613,
+    "name": "Ayşe Kapçı",
+    "fullname": "Ayşe Kapçı",
+    "age": "Reşit",
+    "location": "Isparta",
+    "date": "24/09/2026",
+    "reason": "Tartışma",
+    "by": "Kocası",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.sabah.com.tr/yasam/ayse-cani-kocadan-kacamadi-7666707"
+    ],
+    "image": "https://i.anitsayac.com/ii/3322026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=57613"
+  },
+  {
     "id": 57527,
     "name": "Fatma Özcan",
     "fullname": "Fatma Özcan",
@@ -1447,24 +1555,6 @@
     "url": "https://anitsayac.com/details.aspx?id=57528"
   },
   {
-    "id": 57613,
-    "name": "Ayşe Kapçı",
-    "fullname": "Ayşe Kapçı",
-    "age": "Reşit",
-    "location": "Isparta",
-    "date": "24/09/2026",
-    "reason": "Tartışma",
-    "by": "Kocası",
-    "protection": "Yok",
-    "method": "Ateşli Silah",
-    "status": "Tutuklu",
-    "source": [
-      "https://www.sabah.com.tr/yasam/ayse-cani-kocadan-kacamadi-7666707"
-    ],
-    "image": "https://i.anitsayac.com/ii/3322026.jpg",
-    "url": "https://anitsayac.com/details.aspx?id=57613"
-  },
-  {
     "id": 57526,
     "name": "Ayşe K.",
     "fullname": "Ayşe K.",
@@ -1483,22 +1573,22 @@
     "url": "https://anitsayac.com/details.aspx?id=57526"
   },
   {
-    "id": 57522,
-    "name": "Fadime Ünlü",
-    "fullname": "Fadime Ünlü",
+    "id": 57608,
+    "name": "Fadime Sarıca",
+    "fullname": "Fadime Sarıca",
     "age": "Reşit",
-    "location": "Tekirdağ",
+    "location": "Konya",
     "date": "21/09/2026",
-    "reason": "Tartışma",
+    "reason": "Tespit Edilemeyen",
     "by": "Kocası",
     "protection": "Yok",
-    "method": "Kesici Alet",
+    "method": "Boğularak",
     "status": "Tutuklu",
     "source": [
-      "https://www.hurriyet.com.tr/gundem/esini-oldurup-sabaha-kadar-basinda-bekledi-evlada-en-aci-telefon-annenizi-oldurdum-43314078"
+      "https://www.evrensel.net/haber/6001406/konya-da-kadin-cinayeti-fadime-sarica-evli-oldugu-erkek-tarafindan-bogularak-olduruldu"
     ],
-    "image": "https://i.anitsayac.com/ii/2512026.jpg",
-    "url": "https://anitsayac.com/details.aspx?id=57522"
+    "image": "https://i.anitsayac.com/ii/2972026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=57608"
   },
   {
     "id": 57612,
@@ -1519,22 +1609,22 @@
     "url": "https://anitsayac.com/details.aspx?id=57612"
   },
   {
-    "id": 57608,
-    "name": "Fadime Sarıca",
-    "fullname": "Fadime Sarıca",
+    "id": 57522,
+    "name": "Fadime Ünlü",
+    "fullname": "Fadime Ünlü",
     "age": "Reşit",
-    "location": "Konya",
+    "location": "Tekirdağ",
     "date": "21/09/2026",
-    "reason": "Tespit Edilemeyen",
+    "reason": "Tartışma",
     "by": "Kocası",
     "protection": "Yok",
-    "method": "Boğularak",
+    "method": "Kesici Alet",
     "status": "Tutuklu",
     "source": [
-      "https://www.evrensel.net/haber/6001406/konya-da-kadin-cinayeti-fadime-sarica-evli-oldugu-erkek-tarafindan-bogularak-olduruldu"
+      "https://www.hurriyet.com.tr/gundem/esini-oldurup-sabaha-kadar-basinda-bekledi-evlada-en-aci-telefon-annenizi-oldurdum-43314078"
     ],
-    "image": "https://i.anitsayac.com/ii/2972026.jpg",
-    "url": "https://anitsayac.com/details.aspx?id=57608"
+    "image": "https://i.anitsayac.com/ii/2512026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=57522"
   },
   {
     "id": 57617,
@@ -1573,24 +1663,6 @@
     "url": "https://anitsayac.com/details.aspx?id=57618"
   },
   {
-    "id": 57615,
-    "name": "Meve K.",
-    "fullname": "Meve K.",
-    "age": "Reşit",
-    "location": "Gaziantep",
-    "date": "20/09/2026",
-    "reason": "Tespit Edilemeyen",
-    "by": "Kocası",
-    "protection": "Yok",
-    "method": "Ateşli Silah",
-    "status": "Tutuklu",
-    "source": [
-      "https://ilketv.com.tr/gaziantepte-kadin-cinayeti-evli-oldugu-kadini-oldurup-rastgele-ates-acti-1-olu-3u-cocuk-4-yarali/"
-    ],
-    "image": "https://i.anitsayac.com/ii/3342026.jpg",
-    "url": "https://anitsayac.com/details.aspx?id=57615"
-  },
-  {
     "id": 57620,
     "name": "Ayşe Pabuccu",
     "fullname": "Ayşe Pabuccu",
@@ -1625,6 +1697,24 @@
     ],
     "image": "https://i.anitsayac.com/ii/2502026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=57521"
+  },
+  {
+    "id": 57615,
+    "name": "Meve K.",
+    "fullname": "Meve K.",
+    "age": "Reşit",
+    "location": "Gaziantep",
+    "date": "20/09/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Kocası",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "Tutuklu",
+    "source": [
+      "https://ilketv.com.tr/gaziantepte-kadin-cinayeti-evli-oldugu-kadini-oldurup-rastgele-ates-acti-1-olu-3u-cocuk-4-yarali/"
+    ],
+    "image": "https://i.anitsayac.com/ii/3342026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=57615"
   },
   {
     "id": 57516,
@@ -1751,24 +1841,6 @@
     ],
     "image": "https://i.anitsayac.com/ii/2542026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=57525"
-  },
-  {
-    "id": 57610,
-    "name": "Ayşegül Çoşkun",
-    "fullname": "Ayşegül Çoşkun",
-    "age": "Reşit",
-    "location": "Antalya",
-    "date": "17/09/2026",
-    "reason": "Boşanma Talebi  Tartışma",
-    "by": "Kocası",
-    "protection": "Var (Uzaklaştırma Kararı)",
-    "method": "Ateşli Silah",
-    "status": "Tutuklu",
-    "source": [
-      "https://t24.com.tr/gundem/antalyada-dehset-esi-kayinvalidesi-ve-kayinpederini-oldurdu-ormanda-yakalandi,1348260?_t=179487068244"
-    ],
-    "image": "https://i.anitsayac.com/ii/3292026.jpg",
-    "url": "https://anitsayac.com/details.aspx?id=57610"
   },
   {
     "id": 57611,
@@ -2311,24 +2383,6 @@
     "url": "https://anitsayac.com/details.aspx?id=56501"
   },
   {
-    "id": 57549,
-    "name": "Sultan Kara",
-    "fullname": "Sultan Kara",
-    "age": "Reşit",
-    "location": "Diyarbakır",
-    "date": "29/08/2026",
-    "reason": "Boşanma Talebi",
-    "by": "Kocası",
-    "protection": "Var (Uzaklaştırma Kararı)",
-    "method": "Ateşli Silah",
-    "status": "Tutuklu",
-    "source": [
-      "https://www.cumhuriyet.com.tr/turkiye/diyarbakir-da-sultan-kara-cinayeti-protesto-edildi-kadinlar-olduruldukten-sonra-degil-hayattayken-korunmalidir-2533261"
-    ],
-    "image": "https://i.anitsayac.com/ii/2762026.jpg",
-    "url": "https://anitsayac.com/details.aspx?id=57549"
-  },
-  {
     "id": 57551,
     "name": "Seve Cihangir",
     "fullname": "Seve Cihangir",
@@ -2345,6 +2399,24 @@
     ],
     "image": "https://i.anitsayac.com/ii/2782026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=57551"
+  },
+  {
+    "id": 57549,
+    "name": "Sultan Kara",
+    "fullname": "Sultan Kara",
+    "age": "Reşit",
+    "location": "Diyarbakır",
+    "date": "29/08/2026",
+    "reason": "Boşanma Talebi",
+    "by": "Kocası",
+    "protection": "Var (Uzaklaştırma Kararı)",
+    "method": "Ateşli Silah",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.cumhuriyet.com.tr/turkiye/diyarbakir-da-sultan-kara-cinayeti-protesto-edildi-kadinlar-olduruldukten-sonra-degil-hayattayken-korunmalidir-2533261"
+    ],
+    "image": "https://i.anitsayac.com/ii/2762026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=57549"
   },
   {
     "id": 57556,
@@ -2671,24 +2743,6 @@
     "url": "https://anitsayac.com/details.aspx?id=56493"
   },
   {
-    "id": 57586,
-    "name": "Betül Ünsal Yeşilyurt",
-    "fullname": "Betül Ünsal Yeşilyurt",
-    "age": "Reşit",
-    "location": "Yozgat",
-    "date": "15/08/2026",
-    "reason": "Tespit Edilemeyen",
-    "by": "Tespit Edilemeyen",
-    "protection": "Yok",
-    "method": "Asılarak",
-    "status": "Soruşturma Sürüyor",
-    "source": [
-      "https://www.yozgatgazetesi.com/asayis/savcilik-gecen-hafta-yasamina-son-veren-betuel-yesilyurt-un-sorusturmasini-derinlestiriyor-250775.html"
-    ],
-    "image": "https://i.anitsayac.com/ii/072026.jpg",
-    "url": "https://anitsayac.com/details.aspx?id=57586"
-  },
-  {
     "id": 56490,
     "name": "Özlem Gültekin",
     "fullname": "Özlem Gültekin",
@@ -2705,6 +2759,24 @@
     ],
     "image": "https://i.anitsayac.com/ii/2232026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=56490"
+  },
+  {
+    "id": 57586,
+    "name": "Betül Ünsal Yeşilyurt",
+    "fullname": "Betül Ünsal Yeşilyurt",
+    "age": "Reşit",
+    "location": "Yozgat",
+    "date": "15/08/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Tespit Edilemeyen",
+    "protection": "Yok",
+    "method": "Asılarak",
+    "status": "Soruşturma Sürüyor",
+    "source": [
+      "https://www.yozgatgazetesi.com/asayis/savcilik-gecen-hafta-yasamina-son-veren-betuel-yesilyurt-un-sorusturmasini-derinlestiriyor-250775.html"
+    ],
+    "image": "https://i.anitsayac.com/ii/072026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=57586"
   },
   {
     "id": 57524,
@@ -2798,6 +2870,25 @@
     "url": "https://anitsayac.com/details.aspx?id=57548"
   },
   {
+    "id": 56494,
+    "name": "Bedriye Naz",
+    "fullname": "Bedriye Naz",
+    "age": "Reşit",
+    "location": "Mardin",
+    "date": "11/08/2026",
+    "reason": "Tartışma",
+    "by": "Kocası",
+    "protection": "Yok",
+    "method": "Yüksekten Düşme",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.hurriyet.com.tr/gundem/mardinde-balkondan-dusup-olen-bedriyenin-ablasi-kocasi-5inci-kattan-iterek-oldurdu-43279376",
+      "https://www.sozcu.com.tr/5-inci-kattan-dusen-bedriye-nin-kendisi-atladi-diyen-esini-komsusu-yalanladi-onu-asagi-attim-dedi-p383427"
+    ],
+    "image": "https://i.anitsayac.com/ii/2262026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=56494"
+  },
+  {
     "id": 55512,
     "name": "Gülistan Karadağ",
     "fullname": "Gülistan Karadağ",
@@ -2833,25 +2924,6 @@
     ],
     "image": "https://i.anitsayac.com/ii/2212026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=55513"
-  },
-  {
-    "id": 56494,
-    "name": "Bedriye Naz",
-    "fullname": "Bedriye Naz",
-    "age": "Reşit",
-    "location": "Mardin",
-    "date": "11/08/2026",
-    "reason": "Tartışma",
-    "by": "Kocası",
-    "protection": "Yok",
-    "method": "Yüksekten Düşme",
-    "status": "Tutuklu",
-    "source": [
-      "https://www.hurriyet.com.tr/gundem/mardinde-balkondan-dusup-olen-bedriyenin-ablasi-kocasi-5inci-kattan-iterek-oldurdu-43279376",
-      "https://www.sozcu.com.tr/5-inci-kattan-dusen-bedriye-nin-kendisi-atladi-diyen-esini-komsusu-yalanladi-onu-asagi-attim-dedi-p383427"
-    ],
-    "image": "https://i.anitsayac.com/ii/2262026.jpg",
-    "url": "https://anitsayac.com/details.aspx?id=56494"
   },
   {
     "id": 57581,
@@ -3106,6 +3178,22 @@
     "url": "https://anitsayac.com/details.aspx?id=55501"
   },
   {
+    "id": 59637,
+    "name": "Özlem Yıldız",
+    "fullname": "Özlem Yıldız",
+    "age": "Reşit",
+    "location": "İstanbul",
+    "date": "30/07/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Tanıdığı Birisi",
+    "protection": "Yok",
+    "method": "Tespit Edilemeyen",
+    "status": "Tutuklu",
+    "source": null,
+    "image": "https://i.anitsayac.com/ii/4042026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59637"
+  },
+  {
     "id": 55502,
     "name": "Aysel Bulut",
     "fullname": "Aysel Bulut",
@@ -3230,6 +3318,24 @@
     ],
     "image": "https://i.anitsayac.com/ii/2132026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=55500"
+  },
+  {
+    "id": 59631,
+    "name": "Azize Tekin",
+    "fullname": "Azize Tekin",
+    "age": "Reşit",
+    "location": "Antalya",
+    "date": "26/07/2026",
+    "reason": "Tartışma",
+    "by": "Eski Sevgilisi",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "İntihar",
+    "source": [
+      "https://www.cumhuriyet.com.tr/turkiye/antalya-da-erkek-dehseti-eski-sevgilisini-oldurup-intihar-etti-2523950"
+    ],
+    "image": "https://i.anitsayac.com/ii/3982026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59631"
   },
   {
     "id": 55506,
@@ -3448,6 +3554,24 @@
     "url": "https://anitsayac.com/details.aspx?id=57547"
   },
   {
+    "id": 59630,
+    "name": "Gülseren Doğu",
+    "fullname": "Gülseren Doğu",
+    "age": "Reşit",
+    "location": "Gaziantep",
+    "date": "13/07/2026",
+    "reason": "Tartışma",
+    "by": "Eski Kocası",
+    "protection": "Yok",
+    "method": "Kesici Alet",
+    "status": "İntihar",
+    "source": [
+      "https://www.evrensel.net/haber/5992263/antepte-kadin-cinayeti-gulseren-dogu-bosandigi-erkek-tarafindan-katledildi"
+    ],
+    "image": "https://i.anitsayac.com/ii/3972026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59630"
+  },
+  {
     "id": 55481,
     "name": "Sergül Şen",
     "fullname": "Sergül Şen",
@@ -3539,42 +3663,6 @@
     "url": "https://anitsayac.com/details.aspx?id=55482"
   },
   {
-    "id": 55476,
-    "name": "Emine D.",
-    "fullname": "Emine D.",
-    "age": "Reşit",
-    "location": "Şanlıurfa",
-    "date": "08/07/2026",
-    "reason": "Boşanma Talebi",
-    "by": "Kocası",
-    "protection": "Yok",
-    "method": "Ateşli Silah",
-    "status": "Tutuklu",
-    "source": [
-      "https://t24.com.tr/gundem/sanliurfada-bosanma-asamasindaki-kadin-kocasi-tarafindan-silahla-yaralanarak-hayatini-kaybetti,1334719?_t=1783584811830"
-    ],
-    "image": "https://i.anitsayac.com/ii/1902026.jpg",
-    "url": "https://anitsayac.com/details.aspx?id=55476"
-  },
-  {
-    "id": 55477,
-    "name": "Gülay Polat",
-    "fullname": "Gülay Polat",
-    "age": "Reşit",
-    "location": "İstanbul",
-    "date": "08/07/2026",
-    "reason": "Tespit Edilemeyen",
-    "by": "Tanıdığı Birisi",
-    "protection": "Yok",
-    "method": "Tespit Edilemeyen",
-    "status": "Soruşturma Sürüyor",
-    "source": [
-      "https://t24.com.tr/gundem/kartal-da-metruk-gecekonduda-bulunan-cesedin-sirri-cozuldu-is-arkadasi-gozaltina-alindi,1334711?_t=1783585049928"
-    ],
-    "image": "https://i.anitsayac.com/ii/1912026.jpg",
-    "url": "https://anitsayac.com/details.aspx?id=55477"
-  },
-  {
     "id": 55479,
     "name": "Çisem Çalkantı",
     "fullname": "Çisem Çalkantı",
@@ -3609,6 +3697,42 @@
     ],
     "image": "https://i.anitsayac.com/ii/1942026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=55480"
+  },
+  {
+    "id": 55476,
+    "name": "Emine D.",
+    "fullname": "Emine D.",
+    "age": "Reşit",
+    "location": "Şanlıurfa",
+    "date": "08/07/2026",
+    "reason": "Boşanma Talebi",
+    "by": "Kocası",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "Tutuklu",
+    "source": [
+      "https://t24.com.tr/gundem/sanliurfada-bosanma-asamasindaki-kadin-kocasi-tarafindan-silahla-yaralanarak-hayatini-kaybetti,1334719?_t=1783584811830"
+    ],
+    "image": "https://i.anitsayac.com/ii/1902026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=55476"
+  },
+  {
+    "id": 55477,
+    "name": "Gülay Polat",
+    "fullname": "Gülay Polat",
+    "age": "Reşit",
+    "location": "İstanbul",
+    "date": "08/07/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Tanıdığı Birisi",
+    "protection": "Yok",
+    "method": "Tespit Edilemeyen",
+    "status": "Soruşturma Sürüyor",
+    "source": [
+      "https://t24.com.tr/gundem/kartal-da-metruk-gecekonduda-bulunan-cesedin-sirri-cozuldu-is-arkadasi-gozaltina-alindi,1334711?_t=1783585049928"
+    ],
+    "image": "https://i.anitsayac.com/ii/1912026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=55477"
   },
   {
     "id": 57542,
@@ -3647,6 +3771,24 @@
     "url": "https://anitsayac.com/details.aspx?id=55478"
   },
   {
+    "id": 59627,
+    "name": "Saniye Yaşar",
+    "fullname": "Saniye Yaşar",
+    "age": "Reşit",
+    "location": "Gaziantep",
+    "date": "02/07/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Tanımadığı Birisi",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.haberturk.com/gundem/son-dakika-gaziantep-haberleri-bina-gorevlisi-yasli-kadini-oldurdu-korkunc-cinayet-3895652"
+    ],
+    "image": "https://i.anitsayac.com/ii/3332026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59627"
+  },
+  {
     "id": 55475,
     "name": "Ece Naz",
     "fullname": "Ece Naz",
@@ -3681,6 +3823,24 @@
     ],
     "image": "https://i.anitsayac.com/ii/1882026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=55471"
+  },
+  {
+    "id": 59629,
+    "name": "Havva Karayel",
+    "fullname": "Havva Karayel",
+    "age": "Reşit",
+    "location": "Ankara",
+    "date": "25/06/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Eski Damadı",
+    "protection": "Yok",
+    "method": "Kesici Alet",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.yenibakishaber.com/eski-esine-ve-kayinvalidesine-saldirdi-1-kisi-hayatini-kaybetti"
+    ],
+    "image": "https://i.anitsayac.com/ii/3962026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59629"
   },
   {
     "id": 55467,
@@ -3861,6 +4021,42 @@
     ],
     "image": "https://i.anitsayac.com/ii/1822026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=55465"
+  },
+  {
+    "id": 59628,
+    "name": "Banu Özdağ",
+    "fullname": "Banu Özdağ",
+    "age": "Reşit",
+    "location": "Bursa",
+    "date": "19/06/2026",
+    "reason": "Tartışma",
+    "by": "Tanıdığı Birisi",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "İntihar",
+    "source": [
+      "https://halktv.com.tr/turkiye/tartistigi-kadini-vurup-oldurdu-ayni-silahla-intihar-etti-1037358h"
+    ],
+    "image": "https://i.anitsayac.com/ii/3952026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59628"
+  },
+  {
+    "id": 59636,
+    "name": "Şeyma Azın",
+    "fullname": "Şeyma Azın",
+    "age": "Reşit",
+    "location": "İstanbul",
+    "date": "19/06/2026",
+    "reason": "Tartışma",
+    "by": "Eski Kocası",
+    "protection": "Yok",
+    "method": "Yüksekten Düşme",
+    "status": "İntihar",
+    "source": [
+      "https://halktv.com.tr/turkiye/site-sakinleri-fark-etti-bosanan-genc-cift-bahcede-olu-bulundu-1037309h"
+    ],
+    "image": "https://i.anitsayac.com/ii/4032026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59636"
   },
   {
     "id": 55459,
@@ -4080,24 +4276,6 @@
     "url": "https://anitsayac.com/details.aspx?id=55452"
   },
   {
-    "id": 54469,
-    "name": "Arzu Pekin",
-    "fullname": "Arzu Pekin",
-    "age": "Reşit",
-    "location": "Gümüşhane",
-    "date": "07/06/2026",
-    "reason": "Tartışma",
-    "by": "Kocası",
-    "protection": "Yok",
-    "method": "Darp",
-    "status": "Tutuklu",
-    "source": [
-      "https://www.hurriyet.com.tr/gundem/1-5-yillik-esini-sopayla-dovup-katletti-firari-cani-yakalandiktan-sonra-tutuklandi-43196585"
-    ],
-    "image": "https://i.anitsayac.com/ii/1612026.jpg",
-    "url": "https://anitsayac.com/details.aspx?id=54469"
-  },
-  {
     "id": 57635,
     "name": "Elif T.",
     "fullname": "Elif T.",
@@ -4134,24 +4312,6 @@
     "url": "https://anitsayac.com/details.aspx?id=55453"
   },
   {
-    "id": 55451,
-    "name": "N.Ş.",
-    "fullname": "N.Ş.",
-    "age": "Reşit",
-    "location": "Konya",
-    "date": "05/06/2026",
-    "reason": "Gasp",
-    "by": "Komşusu",
-    "protection": "Yok",
-    "method": "Kesici Alet",
-    "status": "Tutuklu",
-    "source": [
-      "https://www.evrensel.net/haber/5987079/konyada-kadin-cinayeti-komsusunu-olduren-erkek-gozaltina-alindi"
-    ],
-    "image": "https://i.anitsayac.com/ii/1682026.jpg",
-    "url": "https://anitsayac.com/details.aspx?id=55451"
-  },
-  {
     "id": 54468,
     "name": "Yağmur Demirkan",
     "fullname": "Yağmur Demirkan",
@@ -4168,6 +4328,24 @@
     ],
     "image": "https://i.anitsayac.com/ii/1602026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=54468"
+  },
+  {
+    "id": 55451,
+    "name": "Nuran Şenli",
+    "fullname": "Nuran Şenli",
+    "age": "Reşit",
+    "location": "Konya",
+    "date": "05/06/2026",
+    "reason": "Gasp",
+    "by": "Komşusu",
+    "protection": "Yok",
+    "method": "Kesici Alet",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.evrensel.net/haber/5987079/konyada-kadin-cinayeti-komsusunu-olduren-erkek-gozaltina-alindi"
+    ],
+    "image": "https://i.anitsayac.com/ii/1682026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=55451"
   },
   {
     "id": 54467,
@@ -4240,24 +4418,6 @@
     ],
     "image": "https://i.anitsayac.com/ii/1512026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=54459"
-  },
-  {
-    "id": 54460,
-    "name": "Türkan Biçer",
-    "fullname": "Türkan Biçer",
-    "age": "Reşit",
-    "location": "Ankara",
-    "date": "02/06/2026",
-    "reason": "Tespit Edilemeyen",
-    "by": "Nişanlısı",
-    "protection": "Yok",
-    "method": "Yükesekten Düşme",
-    "status": "Tutuklu",
-    "source": [
-      "https://www.hurriyet.com.tr/gundem/turkan-bicerin-dusme-ani-goruntusu-ortaya-cikti-1-5-dakika-balkonda-asili-kalmis-43191021"
-    ],
-    "image": "https://i.anitsayac.com/ii/1522026.jpg",
-    "url": "https://anitsayac.com/details.aspx?id=54460"
   },
   {
     "id": 54461,
@@ -4366,6 +4526,24 @@
     ],
     "image": "https://i.anitsayac.com/ii/1582026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=54466"
+  },
+  {
+    "id": 59640,
+    "name": "Zehra Aydın",
+    "fullname": "Zehra Aydın",
+    "age": "Reşit",
+    "location": "İstanbul",
+    "date": "30/05/2026",
+    "reason": "Kaza Kurşunu",
+    "by": "Tanımadığı Birisi",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.milliyet.com.tr/gundem/guvercin-tartismasi-can-aldi-silah-sesini-duyup-sokaga-cikan-20-yasindaki-zehra-hayatini-kaybetti-7596733"
+    ],
+    "image": "https://i.anitsayac.com/ii/4072026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59640"
   },
   {
     "id": 54457,
@@ -4485,7 +4663,7 @@
     "reason": "Tespit Edilemeyen",
     "by": "Nişanlısı",
     "protection": "Yok",
-    "method": "Yükesekten Düşme",
+    "method": "Yüksekten Düşme",
     "status": "Tutuklu",
     "source": [
       "https://www.sozcu.com.tr/turkan-bicer-in-sir-olumu-ciplak-halde-balkondan-dusmus-p320283"
@@ -4600,6 +4778,24 @@
     ],
     "image": "https://i.anitsayac.com/ii/3212026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=57607"
+  },
+  {
+    "id": 59643,
+    "name": "Gülhan Altunbaş",
+    "fullname": "Gülhan Altunbaş",
+    "age": "Reşit",
+    "location": "Isparta",
+    "date": "05/05/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Tespit Edilemeyen",
+    "protection": "Yok",
+    "method": "Yüksekten Düşme",
+    "status": "Tespit Edilemeyen",
+    "source": [
+      "https://www.evrensel.net/haber/5982728/ispartada-supheli-kadin-olumu-gulhan-altunbas-yasamini-yitirdi"
+    ],
+    "image": "https://i.anitsayac.com/ii/4102026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59643"
   },
   {
     "id": 54441,
@@ -4728,6 +4924,24 @@
     "url": "https://anitsayac.com/details.aspx?id=54440"
   },
   {
+    "id": 59626,
+    "name": "Maise Bayramova",
+    "fullname": "Maise Bayramova",
+    "age": "Reşit",
+    "location": "Iğdır",
+    "date": "27/04/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Tanıdığı Birisi",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "İntihar",
+    "source": [
+      "https://www.tgrthaber.com/yasam/igdirda-kan-donduran-olay-eve-giren-ekipler-soke-oldu-kanlar-icinde-bulundular-3296858"
+    ],
+    "image": "https://i.anitsayac.com/ii/3292026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59626"
+  },
+  {
     "id": 54437,
     "name": "Cangül Çakıroğlu",
     "fullname": "Cangül Çakıroğlu",
@@ -4800,6 +5014,24 @@
     "url": "https://anitsayac.com/details.aspx?id=54431"
   },
   {
+    "id": 59639,
+    "name": "Sevimgül Bodur",
+    "fullname": "Sevimgül Bodur",
+    "age": "Reşit",
+    "location": "Afyonkarahisar",
+    "date": "20/04/2026",
+    "reason": "Tartışma",
+    "by": "Komşuları",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.istiklal.com.tr/son-dakika-asayis-haberleri/afyonkarahisarda-hali-cirpma-kavgasi-kanli-bitti-1091118h"
+    ],
+    "image": "https://i.anitsayac.com/ii/4062026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59639"
+  },
+  {
     "id": 54425,
     "name": "Feyza Keskin",
     "fullname": "Feyza Keskin",
@@ -4870,6 +5102,24 @@
     ],
     "image": "https://i.anitsayac.com/ii/1272026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=54429"
+  },
+  {
+    "id": 59625,
+    "name": "Kerime Ateş",
+    "fullname": "Kerime Ateş",
+    "age": "Reşit",
+    "location": "Diyarbakır",
+    "date": "16/04/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Eski Kocası",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.evrensel.net/haber/5979842/diyarbakir-da-kerima-ates-evli-oldugu-erkek-tarafindan-olduruldu-kizi-agir-yarali"
+    ],
+    "image": "https://i.anitsayac.com/ii/1612026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59625"
   },
   {
     "id": 54424,
@@ -5086,6 +5336,24 @@
     ],
     "image": "https://i.anitsayac.com/ii/1132026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=54411"
+  },
+  {
+    "id": 59638,
+    "name": "Aynur Karadaş",
+    "fullname": "Aynur Karadaş",
+    "age": "Reşit",
+    "location": "Batman",
+    "date": "06/04/2026",
+    "reason": "Kan Davası  Husumet",
+    "by": "Tanıdığı Birisi",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "Tutuklu",
+    "source": [
+      "https://www.dha.com.tr/gundem/annesi-ve-kardesi-oldurulen-mizgin-basta-katil-ve-tum-azmettiriciler-en-agir-cezayi-alsin-2850119"
+    ],
+    "image": "https://i.anitsayac.com/ii/4052026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59638"
   },
   {
     "id": 54410,
@@ -6531,8 +6799,8 @@
   },
   {
     "id": 53353,
-    "name": "İsmi Bilinmiyor",
-    "fullname": "İsmi Bilinmiyor",
+    "name": "Selma Y.",
+    "fullname": "Selma Y.",
     "age": "Reşit",
     "location": "Sakarya",
     "date": "06/02/2026",
@@ -6837,6 +7105,24 @@
     ],
     "image": "https://i.anitsayac.com/ii/142026.jpg",
     "url": "https://anitsayac.com/details.aspx?id=53333"
+  },
+  {
+    "id": 59624,
+    "name": "Satı Bulut",
+    "fullname": "Satı Bulut",
+    "age": "Reşit",
+    "location": "Çorum",
+    "date": "18/01/2026",
+    "reason": "Tespit Edilemeyen",
+    "by": "Kocası",
+    "protection": "Yok",
+    "method": "Ateşli Silah",
+    "status": "İntihar",
+    "source": [
+      "https://www.milliyet.com.tr/gundem/bir-gun-once-cocuklarina-oldurecegim-demis-sizofreni-hastasi-babanin-kan-donduran-plani-7523292"
+    ],
+    "image": "https://i.anitsayac.com/ii/1522026.jpg",
+    "url": "https://anitsayac.com/details.aspx?id=59624"
   },
   {
     "id": 53330,
@@ -65653,8 +65939,8 @@
   },
   {
     "id": 2495,
-    "name": "Leyla Aldemir",
-    "fullname": "Leyla Aldemir",
+    "name": "Leyla Aydemir",
+    "fullname": "Leyla Aydemir",
     "age": "Reşit Değil",
     "location": "Ağrı",
     "date": "03/07/2018",
